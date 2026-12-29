@@ -2854,8 +2854,13 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
+<<<<<<< HEAD
   minimizer-webpack-plugin@5.16.2:
     resolution: {integrity: sha512-qmfj7mgZ5d70MBx5pzX9kFuOo2CKJl5Vsg+deZsVWtnAhNcxCEjhfVIDJlyNotDOcxFVdgaHjhAvjDG1/TuHSQ==}
+=======
+  minimizer-webpack-plugin@5.16.3:
+    resolution: {integrity: sha512-zNLr2mFgEdxh82a73iYXiTWcEPAJwUwDxcwVIjOchnVeqmD+MGaLTrdNfVAZp3+I5j0GGFMV0kGcZ5T5W3kk8A==}
+>>>>>>> 135863a89f267e140fb7ab2d416c3c0bb8efa12d
     engines: {node: '>= 10.13.0'}
     peerDependencies:
       '@minify-html/node': '*'
@@ -3426,8 +3431,13 @@ packages:
     resolution: {integrity: sha512-SHiNtMOUGWBQJwzISiVYKu82GiV4QYGePp3odlY1tuKO7gPtphAT5R/py0fA6xtbgLL/RvtJZnU9b8s0F1q0Xg==}
     engines: {node: '>= 8.9.0'}
 
+<<<<<<< HEAD
   schema-utils@4.8.7:
     resolution: {integrity: sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==}
+=======
+  schema-utils@4.8.8:
+    resolution: {integrity: sha512-wwFYd8/1KlKvV3MV5zGIr0EjWXyex+2OMrtQSDmhtQDLOYeTpW03esDLL5gYpkSeu8umKhz/0yn5XeO5LHV60g==}
+>>>>>>> 135863a89f267e140fb7ab2d416c3c0bb8efa12d
     engines: {node: '>= 10.13.0'}
     hasBin: true
     peerDependencies:
@@ -5926,7 +5936,11 @@ snapshots:
       eslint: 10.17.0(jiti@2.7.0)
       micromatch: 4.0.8
       normalize-path: 3.0.0
+<<<<<<< HEAD
       schema-utils: 4.8.7(webpack@5.114.4)
+=======
+      schema-utils: 4.8.8(webpack@5.114.4)
+>>>>>>> 135863a89f267e140fb7ab2d416c3c0bb8efa12d
       webpack: 5.114.4(postcss@8.5.35)(webpack-cli@7.3.4)
 
   eslint@10.17.0(jiti@2.7.0):
@@ -7003,7 +7017,11 @@ snapshots:
 
   mini-css-extract-plugin@2.10.2(webpack@5.114.4):
     dependencies:
+<<<<<<< HEAD
       schema-utils: 4.8.7(webpack@5.114.4)
+=======
+      schema-utils: 4.8.8(webpack@5.114.4)
+>>>>>>> 135863a89f267e140fb7ab2d416c3c0bb8efa12d
       tapable: 2.3.6
       webpack: 5.114.4(postcss@8.5.35)(webpack-cli@7.3.4)
 
@@ -7023,10 +7041,17 @@ snapshots:
 
   minimist@1.2.8: {}
 
+<<<<<<< HEAD
   minimizer-webpack-plugin@5.16.2(postcss@8.5.35)(webpack@5.114.4):
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.7(webpack@5.114.4)
+=======
+  minimizer-webpack-plugin@5.16.3(postcss@8.5.35)(webpack@5.114.4):
+    dependencies:
+      jest-worker: 27.5.1
+      schema-utils: 4.8.8(webpack@5.114.4)
+>>>>>>> 135863a89f267e140fb7ab2d416c3c0bb8efa12d
       terser: 5.51.4
       webpack: 5.114.4(postcss@8.5.35)(webpack-cli@7.3.4)
     optionalDependencies:
@@ -7557,7 +7582,11 @@ snapshots:
       ajv: 6.15.1
       ajv-keywords: 3.5.2(ajv@6.15.1)
 
+<<<<<<< HEAD
   schema-utils@4.8.7(webpack@5.114.4):
+=======
+  schema-utils@4.8.8(webpack@5.114.4):
+>>>>>>> 135863a89f267e140fb7ab2d416c3c0bb8efa12d
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
@@ -7814,7 +7843,11 @@ snapshots:
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
+<<<<<<< HEAD
       schema-utils: 4.8.7(webpack@5.114.4)
+=======
+      schema-utils: 4.8.8(webpack@5.114.4)
+>>>>>>> 135863a89f267e140fb7ab2d416c3c0bb8efa12d
       terser: 5.51.4
       webpack: 5.114.4(postcss@8.5.35)(webpack-cli@7.3.4)
     optionalDependencies:
@@ -8306,8 +8339,13 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
+<<<<<<< HEAD
       minimizer-webpack-plugin: 5.16.2(postcss@8.5.35)(webpack@5.114.4)
       schema-utils: 4.8.7(webpack@5.114.4)
+=======
+      minimizer-webpack-plugin: 5.16.3(postcss@8.5.35)(webpack@5.114.4)
+      schema-utils: 4.8.8(webpack@5.114.4)
+>>>>>>> 135863a89f267e140fb7ab2d416c3c0bb8efa12d
       tapable: 2.3.6
       watchpack: 2.8.1
       webpack-sources: 3.8.1
