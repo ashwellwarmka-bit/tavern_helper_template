@@ -98,7 +98,11 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "toastr": "^2.1.4",
+<<<<<<< HEAD
     "vue": "^3.5.48",
+=======
+    "vue": "^3.5.49",
+>>>>>>> 1fc398d400a93cfc86730cdf39734003d3570947
     "vue-final-modal": "^4.5.6",
     "vue-router": "^5.7.7",
     "vue-word-highlighter": "^1.2.6",
